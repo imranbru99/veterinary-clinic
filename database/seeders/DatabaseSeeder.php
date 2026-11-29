@@ -242,5 +242,7 @@ Staff: tech notes and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
